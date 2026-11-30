@@ -672,3 +672,14 @@ fieldset.field { border: 0; padding: 0; margin-inline: 0; min-width: 0; }
 .testimonial blockquote p:last-child { margin-bottom: 0; }
 .testimonial figcaption { margin-top: auto; font-weight: 700; font-size: 0.95rem; }
 .testimonial figcaption::before { content: "— "; }
+
+/* Message de soutien de Shirley, à la fin de l'analyse (écran + PDF) */
+.soutien { margin: 2rem 0 1rem; padding: 1.4rem 1.5rem; border-radius: var(--radius-lg); background: var(--accent-soft); border-left: 5px solid var(--powder); }
+.soutien p { margin: 0 0 .7rem; }
+.soutien-titre { font-family: var(--font-title); font-weight: 700; font-size: 1.15rem; color: var(--accent-dark); }
+.soutien-signature { margin: 1rem 0 0 !important; font-weight: 700; font-style: italic; color: var(--accent-dark); }
+@media print {
+  .soutien { background: #F8EFEE; border: 1px solid #D8C8C6; border-left: 4px solid #9B6B69; border-radius: 3mm; padding: 5mm 6mm; margin-top: 8mm; break-inside: avoid; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .soutien p { font-size: 10.5pt; margin: 0 0 2.5mm; }
+  .soutien-titre { font-size: 13pt; }
+}
